@@ -14,7 +14,7 @@ most maintainers will not hold a seat.
 | Name | GitHub | Affiliation | Areas |
 | ---- | ------ | ----------- | ----- |
 | Shaohua Ye | CTRI-yesh | China Telecom | All |
-| Cheng Peng | `GITHUB-HANDLE` | China Telecom | All |
+| Cheng Peng | pecie-pc | China Telecom | All |
 
 Linux Foundation staff are not maintainers of this repository and do not review or merge
 code. LF staff hold administrative access at the organization level as a neutral safeguard,
